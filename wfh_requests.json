@@ -1,0 +1,42 @@
+[
+    {
+        "employee_id": "69d9e3f6be3b46a4050fcf40",
+        "employee_name": "PRATHAMESH KALGUTKAR",
+        "employee_email": "kalgutkar13@gmail.com",
+        "from_date": "2026-06-04",
+        "to_date": "2026-06-05",
+        "reason": "personal probelm\r\n",
+        "request_date": "2026-06-04",
+        "status": "approved"
+    },
+    {
+        "employee_id": "6a2071e0fd58bc73fb5004f4",
+        "employee_name": "PRAJAKTA G KALGUTKAR",
+        "employee_email": "prajaktakalgutkar701@gmail.com",
+        "from_date": "2026-06-03",
+        "to_date": "2026-06-06",
+        "reason": "sickk",
+        "request_date": "2026-06-04",
+        "status": "approved"
+    },
+    {
+        "employee_id": "69c23cefb787eda782568ac5",
+        "employee_name": "PRIYA KALGUTKAR",
+        "employee_email": "priyakalgutkar13@gmail.com",
+        "from_date": "2026-06-03",
+        "to_date": "2026-06-04",
+        "reason": "sick",
+        "request_date": "2026-06-04",
+        "status": "approved"
+    },
+    {
+        "employee_id": "6a2189334810cdb991f36cf9",
+        "employee_name": "PRAJAKTA G KALGUTKAR",
+        "employee_email": "prajaktakalgutkar701@gmail.com",
+        "from_date": "2026-06-06",
+        "to_date": "2026-06-08",
+        "reason": "travelling",
+        "request_date": "2026-06-05",
+        "status": "pending"
+    }
+]

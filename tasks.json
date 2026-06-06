@@ -1,0 +1,42 @@
+[
+    {
+        "id": 1,
+        "name": "Backend API Development",
+        "description": "Create REST API using Flask and MongoDB for employee management system.",
+        "deadline": "2026-05-28",
+        "skills": [
+            "python",
+            "flask",
+            "mongodb"
+        ],
+        "assigned_to": "priyakalgutkar13@gmail.com",
+        "assigned_to_id": "69c23cefb787eda782568ac5",
+        "status": "Pending",
+        "created_at": "2026-05-27T14:33:17.713542+00:00",
+        "upload_slots": [
+            {
+                "status": "pending",
+                "review_status": "pending"
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "name": "Update you  Profile Page",
+        "description": "Improve the employee profile page UI.\r\nAdd profile photo support and update employee details section.",
+        "deadline": "2026-06-05",
+        "skills": [
+            "html"
+        ],
+        "assigned_to": "priyakalgutkar13@gmail.com",
+        "assigned_to_id": "69c23cefb787eda782568ac5",
+        "status": "Pending",
+        "created_at": "2026-06-04T19:30:58.434308+00:00",
+        "upload_slots": [
+            {
+                "status": "pending",
+                "review_status": "pending"
+            }
+        ]
+    }
+]

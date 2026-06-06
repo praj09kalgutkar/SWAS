@@ -1,0 +1,86 @@
+{
+    "2026-04-29": {
+        "69c23cefb787eda782568ac5": {
+            "status": "Absent",
+            "timestamp": "2026-04-29T18:29:04.548201+00:00"
+        },
+        "69d9e3f6be3b46a4050fcf40": {
+            "status": "Late",
+            "timestamp": "2026-04-29T18:29:10.558079+00:00"
+        }
+    },
+    "2026-04-30": {
+        "69c23cefb787eda782568ac5": {
+            "status": "Present",
+            "mode": "office",
+            "check_in": "00:46:58",
+            "check_out": "-"
+        }
+    },
+    "2026-05-02": {
+        "69c23cefb787eda782568ac5": {
+            "status": "Present",
+            "mode": "office",
+            "check_in": "22:59:56",
+            "check_out": "-"
+        }
+    },
+    "2026-05-03": {
+        "69c23cefb787eda782568ac5": {
+            "status": "Present",
+            "mode": "office",
+            "check_in": "00:07:38",
+            "check_out": "-"
+        }
+    },
+    "2026-05-07": {
+        "69c23cefb787eda782568ac5": {
+            "status": "Present",
+            "mode": "office",
+            "check_in": "09:19:16",
+            "check_out": "-"
+        }
+    },
+    "2026-05-27": {
+        "69c23cefb787eda782568ac5": {
+            "status": "Present",
+            "mode": "office",
+            "check_in": "20:09:48",
+            "check_out": "-"
+        }
+    },
+    "2026-06-04": {
+        "6a2071e0fd58bc73fb5004f4": {
+            "status": "Present",
+            "mode": "office",
+            "check_in": "00:00:13",
+            "check_out": "19:16:39"
+        },
+        "69c23cefb787eda782568ac5": {
+            "status": "Present",
+            "mode": "office",
+            "check_in": "15:57:00",
+            "check_out": "19:44:23"
+        },
+        "69d9e3f6be3b46a4050fcf40": {
+            "status": "Present",
+            "mode": "office",
+            "check_in": "16:17:55",
+            "check_out": "19:14:29"
+        }
+    },
+    "2026-06-05": {
+        "69c23cefb787eda782568ac5": {
+            "status": "Present",
+            "mode": "office",
+            "check_in": "01:02:12",
+            "check_out": "-"
+        },
+        "6a2189334810cdb991f36cf9": {
+            "status": "Present",
+            "mode": "office",
+            "check_in": "16:14:16",
+            "check_out": "16:15:38"
+        }
+    }
+}

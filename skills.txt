@@ -1,0 +1,47 @@
+python
+java
+javascript
+c++
+c#
+ruby
+php
+swift
+kotlin
+go
+rust
+typescript
+sql
+html
+css
+react
+angular
+vue
+node.js
+django
+flask
+spring
+.net
+ruby on rails
+machine learning
+deep learning
+natural language processing
+computer vision
+data analysis
+data visualization
+tensorflow
+keras
+pytorch
+scikit-learn
+pandas
+numpy
+matplotlib
+seaborn
+aws
+azure
+google cloud
+docker
+kubernetes
+git
+jenkins
+ansible
+terraform
